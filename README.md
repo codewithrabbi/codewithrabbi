@@ -1,89 +1,45 @@
-<h1 align="center">
-
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&duration=3000&pause=800&color=00F7FF&center=true&vCenter=true&multiline=true&repeat=true&width=700&height=90&lines=Hi+there%2C+I'm+Naimur+Rahman+%F0%9F%91%8B;Full+Stack+Web+Developer;%F0%9F%87%A7%F0%9F%87%A9" alt="Typing SVG" />
-
-</h1> 
-
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,100:00f7ff&height=180&section=header&text=CodeWithRabbi&fontSize=45&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Building%20the%20web%2C%20one%20clean%20line%20of%20code%20at%20a%20time&descAlignY=58&descSize=16" width="100%"/>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/header-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/header-light.svg"><img alt="NAIMUR R. — Full stack developer who builds cinematic web experiences in Rajshahi, BD" src="profile/cards/header-light.svg" width="100%"></picture>
 </p>
 
 <p align="center">
-  <a href="https://github.com/codewithrabbi">
-    <img src="https://komarev.com/ghpvc/?username=codewithrabbi&label=Profile%20Views&color=00f7ff&style=flat-square" alt="profile views" />
-  </a>
-  <img src="https://img.shields.io/github/followers/codewithrabbi?label=Followers&style=flat-square&color=00f7ff" alt="followers" />
-  <img src="https://img.shields.io/badge/Status-Available%20for%20Work-brightgreen?style=flat-square" alt="status" />
-</p>
-
----
-
-### 🚀 About Me
-
-```yaml
-name: "Naimur Rahman"
-github: "@codewithrabbi"
-role: "Full Stack Web Developer"
-education: "CSE Student"
-location: "Bangladesh 🇧🇩"
-current_focus: "Building modern, animated & responsive web experiences"
-wordpress: "Theme & Plugin Development, Theme Customization"
-languages_i_speak: ["Bangla 🇧🇩", "English 🇬🇧"]
-fun_fact: "I turn coffee ☕ into clean, scalable code 💻"
-```
-
-- 🔭 I build full-stack web apps with **HTML, CSS, JS, PHP & MySQL**
-- 🎨 I craft sleek, modern UIs using **Tailwind CSS**
-- 🧠 Solid foundation in **C, C++ & Python**
-- 🔌 I develop **custom WordPress themes & plugins** + full theme customization
-- 🌱 Always learning, always shipping
-- 💬 Ask me about: WordPress, PHP/MySQL, Tailwind, JS
-
----
-
-### 🛠️ Tech Stack
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,js,tailwind,php,mysql,wordpress,cpp,c,py,git,github,vscode,figma&perline=8" alt="tech stack" />
-</p>
-
----
-
-### 📊 GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=codewithrabbi&theme=tokyonight&hide_border=true" width="48%" alt="streak stats"/>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/about-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/about-light.svg"><img alt="About NAIMUR R. presented as git log commits" src="profile/cards/about-light.svg" width="100%"></picture>
 </p>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=codewithrabbi&theme=tokyo-night&hide_border=true&area=true" width="100%" alt="activity graph"/>
-</p>
-
----
-
-
-### 🌐 Connect With Me
-
-<p align="center">
-  <a href="https://github.com/codewithrabbi">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=00f7ff" />
-  </a>
-  <!-- Replace the # below with your real profile links -->
-  <a href="#">
-    <img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" />
-  </a>
-  <a href="#">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-  <a href="#">
-    <img src="https://img.shields.io/badge/Portfolio-0f172a?style=for-the-badge&logo=vercel&logoColor=00f7ff" />
-  </a>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stack-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/stack-light.svg"><img alt="Tech stack: JavaScript, TypeScript, React, Node.js, Tailwind, HTML5, CSS3, PHP, MySQL, Firebase, WordPress, Python, C++, Git, GitHub, Figma" src="profile/cards/stack-light.svg" width="100%"></picture>
 </p>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00f7ff,100:0f172a&height=120&section=footer"/>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/stats-light.svg"><img alt="GitHub stats for @codewithrabbi (Sample data)" src="profile/cards/stats-light.svg" width="49%"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/languages-light.svg"><img alt="Top programming languages for @codewithrabbi (Sample data)" src="profile/cards/languages-light.svg" width="49%"></picture>
 </p>
 
 <p align="center">
-  <i>⭐️ From <a href="https://github.com/codewithrabbi">codewithrabbi</a> — Thanks for stopping by!</i>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/streak-light.svg"><img alt="Contribution graph and streak stats for @codewithrabbi (Sample data)" src="profile/cards/streak-light.svg" width="100%"></picture>
+</p>
+
+<p align="center">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/projects-heading-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/projects-heading-light.svg"><img alt="Featured projects by NAIMUR R." src="profile/cards/projects-heading-light.svg" width="100%"></picture>
+</p>
+
+<p align="center">
+  <a href="https://github.com/codewithrabbi/bdix-iptv"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-1-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/project-1-light.svg"><img alt="bdix-iptv (JavaScript) — Fast web-based live TV streaming app with HLS playback and a real-time Firebase admin panel." src="profile/cards/project-1-light.svg" width="49%"></picture></a>
+  <a href="https://github.com/codewithrabbi/HACKATHON"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-2-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/project-2-light.svg"><img alt="HACKATHON (TypeScript) — TypeScript hackathon build exploring rapid full-stack architecture and interactive UI." src="profile/cards/project-2-light.svg" width="49%"></picture></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/codewithrabbi/Portfolio"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-3-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/project-3-light.svg"><img alt="Portfolio (PHP) — Personal developer portfolio showcasing full-stack projects and responsive layouts." src="profile/cards/project-3-light.svg" width="49%"></picture></a>
+  <a href="https://github.com/codewithrabbi/Restaurant-webpage"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-4-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/project-4-light.svg"><img alt="Restaurant-webpage (HTML) — Responsive restaurant landing page with structured menus and clean visual hierarchy." src="profile/cards/project-4-light.svg" width="49%"></picture></a>
+</p>
+
+<p align="center">
+  <a href="https://instagram.com/codewithrabbi"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-1-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/link-1-light.svg"><img alt="Instagram: @codewithrabbi" src="profile/cards/link-1-light.svg" width="23%"></picture></a>
+  <a href="https://github.com/codewithrabbi"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-2-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/link-2-light.svg"><img alt="GitHub: @codewithrabbi" src="profile/cards/link-2-light.svg" width="23%"></picture></a>
+  <a href="https://linkedin.com/in/codewithrabbi"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-3-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/link-3-light.svg"><img alt="LinkedIn: in/codewithrabbi" src="profile/cards/link-3-light.svg" width="23%"></picture></a>
+  <a href="mailto:hello@codewithrabbi.dev"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-4-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/link-4-light.svg"><img alt="Email: hello@codewithrabbi.dev" src="profile/cards/link-4-light.svg" width="23%"></picture></a>
+</p>
+
+<p align="center">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/footer-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/footer-light.svg"><img alt="git push origin main — Everything up-to-date" src="profile/cards/footer-light.svg" width="100%"></picture>
 </p>

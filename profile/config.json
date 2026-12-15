@@ -1,0 +1,122 @@
+{
+  "username": "codewithrabbi",
+  "name": "NAIMUR R.",
+  "role": "Full stack developer who builds cinematic web experiences",
+  "location": "Rajshahi, BD",
+  "photo": {
+    "path": "profile/avatar.png",
+    "crop": {
+      "left": 0.22,
+      "top": 0.04,
+      "size": 0.56
+    }
+  },
+  "about": [
+    {
+      "message": "feat: building animated full-stack web apps & AI tools",
+      "date": "today"
+    },
+    {
+      "message": "docs: mastering TypeScript, React & motion architecture",
+      "date": "this week"
+    },
+    {
+      "message": "ship: launched bdix-iptv live TV app with Firebase admin",
+      "date": "last month"
+    },
+    {
+      "message": "init: wrote first lines of code & started web dev journey",
+      "date": "2024"
+    }
+  ],
+  "stack": [
+    { "name": "JavaScript", "icon": "javascript" },
+    { "name": "TypeScript", "icon": "typescript" },
+    { "name": "React", "icon": "react" },
+    { "name": "Node.js", "icon": "nodedotjs" },
+    { "name": "Tailwind", "icon": "tailwindcss" },
+    { "name": "HTML5", "icon": "html5" },
+    { "name": "CSS3", "icon": "css" },
+    { "name": "PHP", "icon": "php" },
+    { "name": "MySQL", "icon": "mysql" },
+    { "name": "Firebase", "icon": "firebase" },
+    { "name": "WordPress", "icon": "wordpress" },
+    { "name": "Python", "icon": "python" },
+    { "name": "C++", "icon": "cplusplus" },
+    { "name": "Git", "icon": "git" },
+    { "name": "GitHub", "icon": "github" },
+    { "name": "Figma", "icon": "figma" }
+  ],
+  "projects": [
+    {
+      "name": "bdix-iptv",
+      "url": "https://github.com/codewithrabbi/bdix-iptv",
+      "description": "Fast web-based live TV streaming app with HLS playback and a real-time Firebase admin panel.",
+      "language": "JavaScript",
+      "tags": ["HLS", "Firebase", "Tailwind"]
+    },
+    {
+      "name": "HACKATHON",
+      "url": "https://github.com/codewithrabbi/HACKATHON",
+      "description": "TypeScript hackathon build exploring rapid full-stack architecture and interactive UI.",
+      "language": "TypeScript",
+      "tags": ["TypeScript", "Full Stack", "Web App"]
+    },
+    {
+      "name": "Portfolio",
+      "url": "https://github.com/codewithrabbi/Portfolio",
+      "description": "Personal developer portfolio showcasing full-stack projects and responsive layouts.",
+      "language": "PHP",
+      "tags": ["PHP", "Portfolio", "UI"]
+    },
+    {
+      "name": "Restaurant-webpage",
+      "url": "https://github.com/codewithrabbi/Restaurant-webpage",
+      "description": "Responsive restaurant landing page with structured menus and clean visual hierarchy.",
+      "language": "HTML",
+      "tags": ["HTML5", "CSS3", "Frontend"]
+    }
+  ],
+  "links": [
+    {
+      "label": "Instagram",
+      "handle": "@codewithrabbi",
+      "url": "https://instagram.com/codewithrabbi",
+      "icon": "instagram"
+    },
+    {
+      "label": "GitHub",
+      "handle": "@codewithrabbi",
+      "url": "https://github.com/codewithrabbi",
+      "icon": "github"
+    },
+    {
+      "label": "LinkedIn",
+      "handle": "in/codewithrabbi",
+      "url": "https://linkedin.com/in/codewithrabbi",
+      "icon": "linkedin"
+    },
+    {
+      "label": "Email",
+      "handle": "hello@codewithrabbi.dev",
+      "url": "mailto:hello@codewithrabbi.dev",
+      "icon": "email"
+    }
+  ],
+  "colors": {
+    "light": {
+      "card": "#FBF3EC",
+      "border": "#EAD3CC",
+      "text": "#1E0B0C",
+      "secondary": "#7A5E5A",
+      "squares": ["#F1E2DD", "#F7C6BF", "#F08A80", "#E1141A", "#9A0B10"]
+    },
+    "dark": {
+      "card": "#140A0B",
+      "border": "#2E1A1C",
+      "text": "#FBF3EC",
+      "secondary": "#A98F8B",
+      "squares": ["#24100F", "#5A0D12", "#9A1218", "#E1141A", "#FF5A5E"]
+    }
+  }
+}
